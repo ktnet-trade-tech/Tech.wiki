@@ -1,1 +1,3 @@
-Welcome to the Tech wiki!
+# 무역기술실 기술블로그 Wiki입니다!
+
+- 공유하실 내용들 자유롭게 공유해주세요.
