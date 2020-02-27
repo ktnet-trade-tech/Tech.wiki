@@ -5,6 +5,7 @@
 - 모두가 자유롭게 수정 가능합니다.
 
 ## 인덱스
-- [Spring&Springboot]()
-- [인수인계]()
+- [Spring&Springboot](https://github.com/ktnet-trade-tech/Tech/wiki/Spring-&-Springboot)
 - [다이어트]() 
+- [인수인계]()
+
