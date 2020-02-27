@@ -6,6 +6,6 @@
 
 ## 인덱스
 - [Spring&Springboot](https://github.com/ktnet-trade-tech/Tech/wiki/Spring-&-Springboot)
-- [다이어트]() 
-- [인수인계]()
+- [다이어트](https://github.com/ktnet-trade-tech/Tech/wiki/다이어트) 
+- [인수인계](https://github.com/ktnet-trade-tech/Tech/wiki/인수인계)
 
